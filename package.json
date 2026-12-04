@@ -1,0 +1,17 @@
+{
+  "name": "kjv-word-explorer",
+  "version": "2.0.0",
+  "private": true,
+  "description": "King James Bible reader with verified links from each English word to the Hebrew, Aramaic or Greek behind it. Static site, no runtime dependencies.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "start": "node scripts/serve.mjs",
+    "build:data": "node scripts/build-data.mjs",
+    "check": "node scripts/check.mjs",
+    "test:ui": "python3 tests/ui_test.py http://localhost:3000/"
+  }
+}
