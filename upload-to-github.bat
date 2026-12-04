@@ -4,7 +4,7 @@ rem Uploads this project to GitHub in small pieces, so a slow or unreliable
 rem connection does not time out. Safe to run again: it continues where it stopped.
 
 cd /d "%~dp0"
-set "REPO=https://github.com/Kuumernest/bible-app.git"
+set "REPO=https://github.com/Kuumernest/bible-study.git"
 
 where git >nul 2>nul
 if errorlevel 1 goto nogit
